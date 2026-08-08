@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lessons with Leah | Piano Lessons in Pickerington, OH</title>
+<meta name="description" content="Lessons with Leah — warm, patient piano lessons in Pickerington, OH for all ages, beginners welcome, and special-needs students. Lessons in my home studio or in yours.">
+<meta name="theme-color" content="#4a2545">
+
+<meta property="og:title" content="Lessons with Leah — Piano Lessons in Pickerington, OH">
+<meta property="og:description" content="Warm, patient piano lessons for all ages. Home studio in Pickerington, OH, or I'll come to you. Beginners and special-needs students welcome.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Marcellus&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root{
+    --plum:#4a2545;
+    --plum-soft:#5e3358;
+    --plum-deep:#301627;
+    --plum-ink:#241019;
+    --gold:#c0954f;
+    --gold-deep:#8f6a30;      /* darker — passes contrast on ivory */
+    --gold-light:#e0bd7d;
+    --surface:#fffdf9;
+    --paper:#f7f2e8;
+    --paper-2:#efe4d1;
+    --ink:#2a1f27;            /* body text */
+    --ink-soft:#4a3d45;       /* softened body */
+    --muted:#655360;          /* secondary — ~5.2:1 on paper */
+    --line:#e9ddc9;
+
+    --z-header:50;
+    --z-overlay:40;
+
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+
+  body{
+    font-family:'Hanken Grotesk',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.6;
+    font-size:17.5px;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,40px);}
+
+  h1,h2,h3,.display{font-family:'Marcellus','Georgia',serif;font-weight:400;letter-spacing:.2px;}
+  .script{font-family:'Petit Formal Script',cursive;font-weight:400;}
+
+  a{color:inherit;}
+  ::selection{background:var(--gold-light);color:var(--plum-deep);}
+
+  /* ============ HEADER ============ */
+  .site-header{
+    position:sticky;top:0;z-index:var(--z-header);
+    background:rgba(247,242,232,.86);
+    -webkit-backdrop-filter:saturate(1.4) blur(10px);
+            backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease,background .3s ease;
+  }
+  .site-header.scrolled{border-bottom-color:var(--line);}
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;}
+  .brand-mark{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--plum);}
+  .brand-mark .clef{width:26px;height:26px;flex:none;}
+  .brand-mark .name{font-family:'Marcellus',serif;font-size:19px;letter-spacing:.4px;}
+  .brand-mark .name em{font-family:'Petit Formal Script',cursive;font-style:normal;color:var(--gold-deep);font-size:20px;padding:0 1px;}
+  .header-cta{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    font-size:15px;font-weight:600;color:var(--plum);
+    padding:9px 17px;border-radius:999px;border:1.5px solid var(--gold);
+    transition:background .18s ease,color .18s ease;
+  }
+  .header-cta svg{width:15px;height:15px;stroke:var(--gold-deep);fill:none;}
+  .header-cta:hover{background:var(--plum);color:#fbf3e6;}
+  .header-cta:hover svg{stroke:var(--gold-light);}
+
+  /* ============ HERO ============ */
+  .hero{position:relative;padding:clamp(40px,7vw,76px) 0 clamp(48px,7vw,80px);overflow:hidden;}
+  .hero::before{ /* faint staff lines */
+    content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(to bottom,transparent 0 15px,rgba(74,37,69,.045) 15px 16px);
+    -webkit-mask-image:radial-gradient(80% 70% at 30% 30%,#000,transparent 80%);
+            mask-image:radial-gradient(80% 70% at 30% 30%,#000,transparent 80%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:1;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,64px);align-items:center;}
+
+  .kicker{
+    display:inline-flex;align-items:center;gap:9px;
+    font-size:14px;color:var(--gold-deep);font-weight:600;letter-spacing:.02em;margin-bottom:22px;
+  }
+  .kicker svg{width:16px;height:16px;stroke:var(--gold-deep);fill:none;}
+
+  .hero h1{
+    font-size:clamp(52px,8.5vw,88px);line-height:.94;color:var(--plum);
+    text-wrap:balance;margin-bottom:20px;
+  }
+  .hero h1 .with{display:block;font-family:'Petit Formal Script',cursive;
+    font-size:.52em;color:var(--gold-deep);line-height:1;margin:.04em 0 .02em;font-weight:400;}
+  .hero .lede{font-size:clamp(18px,2.4vw,21px);color:var(--ink-soft);max-width:34ch;margin-bottom:14px;}
+  .place{display:inline-flex;align-items:center;gap:9px;color:var(--muted);font-size:16px;margin-bottom:28px;}
+  .place svg{width:17px;height:17px;stroke:var(--gold-deep);fill:none;flex:none;}
+
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    padding:14px 26px;border-radius:11px;font-weight:600;font-size:16.5px;
+    transition:transform .18s var(--ease),box-shadow .18s var(--ease),background .18s ease;
+  }
+  .btn svg{width:18px;height:18px;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn:active{transform:translateY(0);}
+  .btn-primary{background:var(--plum);color:#fbf3e6;box-shadow:0 6px 18px rgba(74,37,69,.28);}
+  .btn-primary svg{stroke:var(--gold-light);fill:none;}
+  .btn-primary:hover{background:var(--plum-soft);box-shadow:0 12px 26px rgba(74,37,69,.34);}
+  .btn-ghost{background:transparent;color:var(--plum);border:1.5px solid var(--gold);}
+  .btn-ghost svg{stroke:var(--gold-deep);fill:none;}
+  .btn-ghost:hover{background:rgba(192,149,79,.12);}
+
+  a:focus-visible,.btn:focus-visible,.header-cta:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px;}
+
+  /* hero image — plum duotone piano keys */
+  .hero-figure{position:relative;}
+  .hero-photo{
+    position:relative;width:100%;aspect-ratio:4/5;border-radius:20px;overflow:hidden;
+    background:linear-gradient(155deg,var(--plum-soft),var(--plum) 55%,var(--plum-deep));
+    box-shadow:0 30px 60px rgba(48,22,39,.28),0 4px 12px rgba(48,22,39,.14);
+  }
+  .hero-photo::after{ /* faint keys texture behind, in case photo is slow/absent */
+    content:"";position:absolute;inset:auto 0 0 0;height:38%;
+    background:repeating-linear-gradient(90deg,rgba(255,253,249,.10) 0 22px,transparent 22px 24px,rgba(0,0,0,.14) 24px 26px,transparent 26px 30px);
+    -webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000);
+  }
+  .hero-photo img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;
+    mix-blend-mode:luminosity;opacity:.9;
+  }
+  .hero-photo .sheen{position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:radial-gradient(120% 80% at 75% 10%,rgba(224,189,125,.28),transparent 55%);}
+  /* ============ SECTIONS ============ */
+  section{padding:clamp(56px,9vw,96px) 0;}
+  .sec-title{font-size:clamp(30px,5vw,46px);color:var(--plum);line-height:1.04;text-wrap:balance;}
+  .sec-lede{color:var(--ink-soft);font-size:clamp(17px,2vw,19.5px);max-width:52ch;margin-top:14px;text-wrap:pretty;}
+  .flourish{display:inline-flex;align-items:center;gap:12px;margin-bottom:20px;color:var(--gold);}
+  .flourish::before,.flourish::after{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));}
+  .flourish::after{background:linear-gradient(90deg,var(--gold),transparent);}
+  .flourish svg{width:20px;height:20px;}
+
+  /* ---- LESSONS ---- */
+  .lessons{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .lessons-head{text-align:center;margin-bottom:clamp(36px,5vw,54px);display:flex;flex-direction:column;align-items:center;}
+  .options{
+    display:grid;grid-template-columns:1fr 1fr;
+    background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;
+    box-shadow:0 10px 40px rgba(48,22,39,.07);max-width:860px;margin:0 auto;
+  }
+  .option{padding:clamp(28px,4vw,44px);position:relative;display:flex;flex-direction:column;}
+  .option .price{margin-top:auto;}
+  .option + .option{border-left:1px solid var(--line);}
+  .option .ic{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(160deg,var(--plum-soft),var(--plum));margin-bottom:20px;
+    box-shadow:inset 0 0 0 1px rgba(224,189,125,.3);}
+  .option .ic svg{width:27px;height:27px;stroke:var(--gold-light);fill:none;}
+  .option h3{font-size:26px;color:var(--plum);margin-bottom:8px;}
+  .option p{color:var(--ink-soft);font-size:16px;margin-bottom:20px;}
+  .price{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;}
+  .price .amt{font-family:'Marcellus',serif;font-size:30px;color:var(--plum);}
+  .price .amt small{font-size:15px;color:var(--muted);font-family:'Hanken Grotesk',sans-serif;}
+  .price .sep{color:var(--line);}
+  .options-note{text-align:center;margin-top:24px;color:var(--muted);font-size:15.5px;}
+
+  /* ---- WELCOME / INCLUSION band ---- */
+  .welcome{position:relative;overflow:hidden;background:
+    radial-gradient(130% 120% at 15% 0%,var(--plum-soft),var(--plum) 55%,var(--plum-deep));color:#f4e9dd;}
+  .welcome::before{content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(to bottom,transparent 0 15px,rgba(224,189,125,.06) 15px 16px);pointer-events:none;}
+  .welcome .wrap{position:relative;z-index:1;text-align:center;max-width:760px;}
+  .welcome h2{color:#fff;font-size:clamp(28px,4.5vw,42px);line-height:1.08;text-wrap:balance;}
+  .welcome p{color:#e7d8c9;font-size:clamp(17px,2.1vw,20px);margin:18px auto 0;max-width:56ch;text-wrap:pretty;}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px;}
+  .chip{display:inline-flex;align-items:center;gap:9px;
+    background:rgba(255,253,249,.08);border:1px solid rgba(224,189,125,.32);border-radius:999px;
+    padding:11px 20px;font-size:15.5px;color:#f4e9dd;font-weight:500;}
+  .chip svg{width:17px;height:17px;stroke:var(--gold-light);fill:none;flex:none;}
+
+  /* ---- ABOUT ---- */
+  .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,72px);align-items:center;}
+  .portrait{
+    position:relative;aspect-ratio:1;border-radius:20px;overflow:hidden;max-width:360px;width:100%;
+    background:linear-gradient(160deg,var(--plum-soft),var(--plum) 62%,var(--plum-deep));
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 24px 50px rgba(48,22,39,.24);border:6px solid var(--surface);outline:1px solid var(--line);
+  }
+  .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;z-index:1;}
+  .portrait .initial{font-family:'Petit Formal Script',cursive;font-size:120px;color:var(--gold-light);opacity:.92;}
+  .about-body h2{margin-bottom:8px;}
+  .about-body .lede{font-family:'Marcellus',serif;font-size:clamp(21px,2.8vw,27px);color:var(--plum);
+    line-height:1.28;margin:6px 0 20px;text-wrap:balance;}
+  .about-body p{color:var(--ink-soft);margin-bottom:16px;max-width:60ch;text-wrap:pretty;}
+  .about-body .placeholder{color:var(--muted);font-style:italic;}
+  .signature{margin-top:24px;}
+  .signature .sig{font-family:'Petit Formal Script',cursive;font-size:42px;color:var(--gold-deep);line-height:1;}
+  .signature small{display:block;color:var(--muted);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px;}
+
+  /* ---- CONTACT ---- */
+  .contact{position:relative;overflow:hidden;text-align:center;color:#f4e9dd;
+    background:radial-gradient(120% 100% at 50% 0%,#5e3358,var(--plum) 48%,var(--plum-deep));}
+  .contact::before{content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(to bottom,transparent 0 15px,rgba(224,189,125,.05) 15px 16px);pointer-events:none;}
+  .contact .wrap{position:relative;z-index:1;max-width:680px;}
+  .contact h2{color:#fff;font-size:clamp(32px,5.5vw,52px);line-height:1.02;text-wrap:balance;}
+  .contact .invite{font-family:'Petit Formal Script',cursive;color:var(--gold-light);font-size:clamp(22px,3vw,28px);margin:6px 0 24px;}
+  .contact .email-lg{display:inline-flex;align-items:center;gap:12px;margin:8px 0 30px;
+    font-family:'Marcellus',serif;font-size:clamp(19px,3vw,26px);color:#fff;text-decoration:none;
+    border-bottom:1px solid rgba(224,189,125,.4);padding-bottom:4px;transition:border-color .2s ease;}
+  .contact .email-lg:hover{border-bottom-color:var(--gold-light);}
+  .contact .email-lg svg{width:24px;height:24px;stroke:var(--gold-light);fill:none;}
+  .contact .btn-gold{background:linear-gradient(180deg,var(--gold-light),var(--gold));color:var(--plum-deep);
+    box-shadow:0 8px 22px rgba(192,149,79,.34);}
+  .contact .btn-gold svg{stroke:var(--plum-deep);}
+  .contact .meta{margin-top:22px;color:#d9c7b7;font-size:15px;}
+
+  /* ---- FOOTER ---- */
+  footer{background:var(--plum-ink);color:#a9929f;text-align:center;padding:34px 20px;font-size:14px;line-height:1.7;}
+  footer .fname{color:var(--gold-light);font-family:'Marcellus',serif;letter-spacing:.4px;}
+  footer .powered{margin-top:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;}
+  footer .powered a{color:#a2909a;text-decoration:none;border-bottom:1px solid rgba(224,189,125,.24);transition:color .18s ease;}
+  footer .powered a:hover{color:var(--gold-light);}
+
+  /* ============ MOTION ============ */
+  .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);}
+  .js .reveal.in{opacity:1;transform:none;}
+  .js .stagger > *{opacity:0;transform:translateY(20px);}
+  .js .stagger.in > *{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease);}
+  .js .stagger.in > *:nth-child(2){transition-delay:.08s;}
+  .js .stagger.in > *:nth-child(3){transition-delay:.16s;}
+  .js .stagger.in > *:nth-child(4){transition-delay:.24s;}
+  .js .stagger.in > *:nth-child(5){transition-delay:.32s;}
+
+  /* hero entrance (plays on load, no scroll needed) */
+  .js .hero-anim{opacity:0;animation:riseIn .9s var(--ease) forwards;}
+  .js .hero-anim.d1{animation-delay:.05s;}
+  .js .hero-anim.d2{animation-delay:.15s;}
+  .js .hero-anim.d3{animation-delay:.25s;}
+  .js .hero-anim.d4{animation-delay:.35s;}
+  .js .hero-figure{opacity:0;animation:figIn 1s var(--ease) .2s forwards;}
+  @keyframes riseIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
+  @keyframes figIn{from{opacity:0;transform:translateY(30px) scale(.98);}to{opacity:1;transform:none;}}
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;gap:40px;}
+    .hero-figure{width:100%;max-width:420px;margin:0 auto;order:-1;}
+    .hero .lede{max-width:none;}
+    .about .wrap{grid-template-columns:1fr;text-align:center;justify-items:center;}
+    .about-body p,.about-body .lede{max-width:60ch;}
+    .signature{text-align:center;}
+  }
+  @media (max-width:640px){
+    .header-cta span{display:none;}
+    .header-cta{padding:9px;}
+    .options{grid-template-columns:1fr;}
+    .option + .option{border-left:none;border-top:1px solid var(--line);}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{animation:none !important;transition:none !important;}
+    .js .reveal,.js .stagger > *,.js .hero-anim,.js .hero-figure{opacity:1 !important;transform:none !important;}
+    .btn:hover,.header-cta:hover{transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="header">
+  <div class="wrap">
+    <a class="brand-mark" href="#top" aria-label="Lessons with Leah — home">
+      <svg class="clef" viewBox="0 0 24 40" fill="none" stroke="var(--gold-deep)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 33.5c0 2.6-1.7 4.3-3.7 4.3-1.7 0-3-1.1-3-2.7 0-1.4 1-2.4 2.3-2.4 1.2 0 2.1.9 2.1 2 0 .9-.6 1.6-1.4 1.7M12 33.5 10.4 6.6C10.2 3.8 11.6 2 13.4 2c1.6 0 2.8 1.4 2.8 3.3 0 3.4-3.1 6.2-7 9.1C5.7 17 3 19.6 3 23.1c0 4 3.3 6.9 7.6 6.9 4 0 6.9-2.7 6.9-6.1 0-2.8-2-4.9-4.6-4.9-2.2 0-3.9 1.6-3.9 3.6"/>
+      </svg>
+      <span class="name">Lessons <em>with</em> Leah</span>
+    </a>
+    <a class="header-cta" href="mailto:leahrolston@gmail.com?subject=Piano%20Lessons%20Inquiry">
+      <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>
+      <span>Email Leah</span>
+    </a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="kicker hero-anim d1">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        Piano lessons in Pickerington, OH
+      </span>
+      <h1 class="hero-anim d2">Lessons<span class="with">with</span>Leah</h1>
+      <p class="lede hero-anim d3">Sit down at the piano and fall in love with music — one patient, joyful lesson at a time.</p>
+      <span class="place hero-anim d3">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Home studio, or I'll come to you
+      </span>
+      <div class="cta-row hero-anim d4">
+        <a class="btn btn-primary" href="mailto:leahrolston@gmail.com?subject=Piano%20Lessons%20Inquiry">
+          <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>
+          Email Leah
+        </a>
+        <a class="btn btn-ghost" href="#lessons">
+          <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          See lessons &amp; rates
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-figure">
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1512733596533-7b00ccf8ebaf?auto=format&fit=crop&w=1100&q=80"
+             alt="Close-up of piano keys in warm light" loading="eager"
+             onerror="this.style.display='none'">
+        <span class="sheen"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LESSONS ============ -->
+<section class="lessons" id="lessons">
+  <div class="wrap">
+    <div class="lessons-head reveal">
+      <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+      <h2 class="sec-title">Piano lessons, your way</h2>
+      <p class="sec-lede">Weekly lessons on a real piano — come to my home studio, or I'll bring the lesson to yours.</p>
+    </div>
+
+    <div class="options reveal">
+      <div class="option">
+        <div class="ic"><svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z"/><path d="M7 5v9M11 5v9M15 5v9M19 5v9M5 14h14"/></svg></div>
+        <h3>At my home studio</h3>
+        <p>A calm, welcoming space in Pickerington, set up for focused practice and steady progress.</p>
+        <div class="price">
+          <span class="amt">$25<small> / 30-min session</small></span>
+        </div>
+      </div>
+      <div class="option">
+        <div class="ic"><svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>I come to you</h3>
+        <p>Lessons at home on your own piano or keyboard. Travel within the Pickerington area is included.</p>
+        <div class="price">
+          <span class="amt">$30<small> / 30-min session</small></span>
+        </div>
+      </div>
+    </div>
+    <p class="options-note reveal">Rates may change in the future. More lessons on the way — stay tuned for what's next.</p>
+  </div>
+</section>
+
+<!-- ============ WELCOME / INCLUSION ============ -->
+<section class="welcome">
+  <div class="wrap reveal">
+    <h2>A place at the bench for every student</h2>
+    <p>Total beginners, curious grown-ups, and children who learn a little differently all belong here. Lessons move at the pace that fits each student — always patient, always encouraging.</p>
+    <div class="chips stagger">
+      <span class="chip"><svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>All ages, ages 4 to adult</span>
+      <span class="chip"><svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z"/></svg>Special-needs friendly</span>
+      <span class="chip"><svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6Z"/></svg>Beginners a specialty</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about">
+  <div class="wrap">
+    <div class="portrait reveal">
+      <img src="leah.jpg" alt="Leah, piano teacher and founder of Lessons with Leah"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+      <span class="initial" style="display:none;">L</span>
+    </div>
+    <div class="about-body reveal">
+      <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+      <h2 class="sec-title">Hi, I'm Leah</h2>
+      <p class="lede">I believe every child — and every grown-up — can find real joy at the piano.</p>
+      <p class="placeholder">[Placeholder bio — Leah's story goes here: how long she's played, where she studied, favorite music to teach, recital and performance experience, and what she loves most about helping new pianists discover the keyboard.]</p>
+      <p>My lessons are patient, encouraging, and shaped around each student. Whether you're pressing your very first key or returning to music after years away, we'll go at your pace and celebrate every small win along the way.</p>
+      <div class="signature">
+        <div class="sig">Leah</div>
+        <small>Lessons with Leah · Pickerington, OH</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <h2>Ready to begin?</h2>
+    <div class="invite">I'd love to hear from you</div>
+    <a class="email-lg" href="mailto:leahrolston@gmail.com?subject=Piano%20Lessons%20Inquiry">
+      <svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>
+      leahrolston@gmail.com
+    </a>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn btn-gold" href="mailto:leahrolston@gmail.com?subject=Piano%20Lessons%20Inquiry">
+        <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" fill="none"/><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+        Send an email
+      </a>
+    </div>
+    <p class="meta">Serving Pickerington, OH and nearby communities</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>© <span id="yr"></span> <span class="fname">Lessons with Leah</span> · Piano Lessons · Pickerington, OH</div>
+  <div class="powered"><a href="https://bishop.therolstons.com/" target="_blank" rel="noopener">Powered by The Bishop</a></div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // sticky header hairline on scroll
+  var header = document.getElementById('header');
+  var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 8); };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  // scroll reveals
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.16, rootMargin:'0px 0px -60px 0px'});
+  document.querySelectorAll('.reveal,.stagger').forEach(function(el){ io.observe(el); });
+</script>
+
+</body>
+</html>
