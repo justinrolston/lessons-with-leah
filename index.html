@@ -6,6 +6,8 @@
 <title>Lessons with Leah | Piano Lessons in Pickerington, OH</title>
 <meta name="description" content="Lessons with Leah — warm, patient piano lessons in Pickerington, OH for all ages, beginners welcome, and special-needs students. Lessons in my home studio or in yours.">
 <meta name="theme-color" content="#4a2545">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
 
 <meta property="og:title" content="Lessons with Leah — Piano Lessons in Pickerington, OH">
 <meta property="og:description" content="Warm, patient piano lessons for all ages. Home studio in Pickerington, OH, or I'll come to you. Beginners and special-needs students welcome.">
@@ -179,19 +181,24 @@
   .price .sep{color:var(--line);}
   .options-note{text-align:center;margin-top:24px;color:var(--muted);font-size:15.5px;}
 
-  /* ---- WELCOME / INCLUSION band ---- */
-  .welcome{position:relative;overflow:hidden;background:
-    radial-gradient(130% 120% at 15% 0%,var(--plum-soft),var(--plum) 55%,var(--plum-deep));color:#f4e9dd;}
+  /* ---- WELCOME / INCLUSION band (light) ---- */
+  .welcome{position:relative;overflow:hidden;background:var(--surface);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
   .welcome::before{content:"";position:absolute;inset:0;
-    background-image:repeating-linear-gradient(to bottom,transparent 0 15px,rgba(224,189,125,.06) 15px 16px);pointer-events:none;}
-  .welcome .wrap{position:relative;z-index:1;text-align:center;max-width:760px;}
-  .welcome h2{color:#fff;font-size:clamp(28px,4.5vw,42px);line-height:1.08;text-wrap:balance;}
-  .welcome p{color:#e7d8c9;font-size:clamp(17px,2.1vw,20px);margin:18px auto 0;max-width:56ch;text-wrap:pretty;}
+    background-image:repeating-linear-gradient(to bottom,transparent 0 15px,rgba(74,37,69,.045) 15px 16px);
+    -webkit-mask-image:radial-gradient(72% 80% at 50% 40%,#000,transparent 82%);
+            mask-image:radial-gradient(72% 80% at 50% 40%,#000,transparent 82%);
+    pointer-events:none;}
+  .welcome .wrap{position:relative;z-index:1;text-align:center;max-width:760px;
+    display:flex;flex-direction:column;align-items:center;}
+  .welcome h2{color:var(--plum);font-size:clamp(28px,4.5vw,42px);line-height:1.08;text-wrap:balance;}
+  .welcome p{color:var(--ink-soft);font-size:clamp(17px,2.1vw,20px);margin:18px auto 0;max-width:56ch;text-wrap:pretty;}
   .chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px;}
   .chip{display:inline-flex;align-items:center;gap:9px;
-    background:rgba(255,253,249,.08);border:1px solid rgba(224,189,125,.32);border-radius:999px;
-    padding:11px 20px;font-size:15.5px;color:#f4e9dd;font-weight:500;}
-  .chip svg{width:17px;height:17px;stroke:var(--gold-light);fill:none;flex:none;}
+    background:var(--paper);border:1px solid var(--line);border-radius:999px;
+    padding:11px 20px;font-size:15.5px;color:var(--plum);font-weight:500;
+    box-shadow:0 2px 10px rgba(48,22,39,.05);}
+  .chip svg{width:17px;height:17px;stroke:var(--gold-deep);fill:none;flex:none;}
 
   /* ---- ABOUT ---- */
   .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,72px);align-items:center;}
@@ -318,9 +325,9 @@
           <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>
           Email Leah
         </a>
-        <a class="btn btn-ghost" href="#lessons">
-          <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          See lessons &amp; rates
+        <a class="btn btn-ghost" href="#contact">
+          <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          Get in touch
         </a>
       </div>
     </div>
@@ -336,68 +343,16 @@
   </div>
 </section>
 
-<!-- ============ LESSONS ============ -->
-<section class="lessons" id="lessons">
-  <div class="wrap">
-    <div class="lessons-head reveal">
-      <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-      <h2 class="sec-title">Piano lessons, your way</h2>
-      <p class="sec-lede">Weekly lessons on a real piano — come to my home studio, or I'll bring the lesson to yours.</p>
-    </div>
-
-    <div class="options reveal">
-      <div class="option">
-        <div class="ic"><svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z"/><path d="M7 5v9M11 5v9M15 5v9M19 5v9M5 14h14"/></svg></div>
-        <h3>At my home studio</h3>
-        <p>A calm, welcoming space in Pickerington, set up for focused practice and steady progress.</p>
-        <div class="price">
-          <span class="amt">$25<small> / 30-min session</small></span>
-        </div>
-      </div>
-      <div class="option">
-        <div class="ic"><svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></div>
-        <h3>I come to you</h3>
-        <p>Lessons at home on your own piano or keyboard. Travel within the Pickerington area is included.</p>
-        <div class="price">
-          <span class="amt">$30<small> / 30-min session</small></span>
-        </div>
-      </div>
-    </div>
-    <p class="options-note reveal">Rates may change in the future. More lessons on the way — stay tuned for what's next.</p>
-  </div>
-</section>
-
 <!-- ============ WELCOME / INCLUSION ============ -->
 <section class="welcome">
   <div class="wrap reveal">
+    <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
     <h2>A place at the bench for every student</h2>
     <p>Total beginners, curious grown-ups, and children who learn a little differently all belong here. Lessons move at the pace that fits each student — always patient, always encouraging.</p>
     <div class="chips stagger">
       <span class="chip"><svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>All ages, ages 4 to adult</span>
       <span class="chip"><svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z"/></svg>Special-needs friendly</span>
       <span class="chip"><svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6Z"/></svg>Beginners a specialty</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ABOUT ============ -->
-<section class="about">
-  <div class="wrap">
-    <div class="portrait reveal">
-      <img src="leah.jpg" alt="Leah, piano teacher and founder of Lessons with Leah"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-      <span class="initial" style="display:none;">L</span>
-    </div>
-    <div class="about-body reveal">
-      <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-      <h2 class="sec-title">Hi, I'm Leah</h2>
-      <p class="lede">I believe every child — and every grown-up — can find real joy at the piano.</p>
-      <p class="placeholder">[Placeholder bio — Leah's story goes here: how long she's played, where she studied, favorite music to teach, recital and performance experience, and what she loves most about helping new pianists discover the keyboard.]</p>
-      <p>My lessons are patient, encouraging, and shaped around each student. Whether you're pressing your very first key or returning to music after years away, we'll go at your pace and celebrate every small win along the way.</p>
-      <div class="signature">
-        <div class="sig">Leah</div>
-        <small>Lessons with Leah · Pickerington, OH</small>
-      </div>
     </div>
   </div>
 </section>
@@ -417,7 +372,7 @@
         Send an email
       </a>
     </div>
-    <p class="meta">Serving Pickerington, OH and nearby communities</p>
+    <p class="meta">Full site coming soon · Serving Pickerington, OH and nearby communities</p>
   </div>
 </section>
 </main>
