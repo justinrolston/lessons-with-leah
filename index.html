@@ -145,7 +145,6 @@
   }
   .hero-photo img{
     position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;
-    mix-blend-mode:luminosity;opacity:.9;
   }
   .hero-photo .sheen{position:absolute;inset:0;z-index:2;pointer-events:none;
     background:radial-gradient(120% 80% at 75% 10%,rgba(224,189,125,.28),transparent 55%);}
@@ -334,9 +333,11 @@
 
     <div class="hero-figure">
       <div class="hero-photo">
-        <img src="https://images.unsplash.com/photo-1512733596533-7b00ccf8ebaf?auto=format&fit=crop&w=1100&q=80"
-             alt="Close-up of piano keys in warm light" loading="eager"
-             onerror="this.style.display='none'">
+        <picture>
+          <source srcset="img/hero.webp" type="image/webp">
+          <img src="img/hero.jpg" width="750" height="1000"
+               alt="Leah sitting beside a young student, both playing the piano together" loading="eager" fetchpriority="high">
+        </picture>
         <span class="sheen"></span>
       </div>
     </div>
@@ -360,8 +361,12 @@
 <!-- ============ ABOUT ============ -->
 <section class="about" id="about">
   <div class="wrap">
-    <div class="portrait reveal" aria-hidden="true">
-      <span class="initial">L</span>
+    <div class="portrait reveal">
+      <picture>
+        <source srcset="img/leah.webp" type="image/webp">
+        <img src="img/leah.jpg" width="720" height="720" loading="lazy"
+             alt="Leah smiling outdoors among autumn leaves">
+      </picture>
     </div>
     <div class="about-body reveal">
       <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
