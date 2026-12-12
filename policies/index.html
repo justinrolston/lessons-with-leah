@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Policies | Lessons with Leah</title>
+<meta name="description" content="Studio policies for Lessons with Leah piano lessons in Pickerington, OH: cancellations, make-up lessons, and studio breaks.">
+<meta name="theme-color" content="#4a2545">
+<link rel="canonical" href="https://lessonswithleah.com/policies/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+
+<meta property="og:title" content="Studio Policies | Lessons with Leah">
+<meta property="og:description" content="Cancellations, make-up lessons, and studio breaks for Lessons with Leah piano students.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lessonswithleah.com/policies/">
+<meta property="og:image" content="https://lessonswithleah.com/img/hero.jpg?v=3">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Leah sitting beside a young student, both playing the piano together">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Marcellus&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+
+<!--
+  Shared look: these tokens, the header and the footer are copied from /index.html.
+  If you change them there, change them here too.
+
+  Adding a document later:
+    1. Copy one <section class="doc"> block below and give it a new id.
+    2. Add a matching <li><a href="#that-id">…</a></li> to the contents list.
+  A document that has to be printed or signed (a PDF) can sit in /policies/ too
+  and be linked from its own section.
+-->
+<style>
+  :root{
+    --plum:#4a2545;
+    --plum-soft:#5e3358;
+    --plum-deep:#301627;
+    --plum-ink:#241019;
+    --gold:#c0954f;
+    --gold-deep:#8f6a30;
+    --gold-light:#e0bd7d;
+    --surface:#fffdf9;
+    --paper:#f7f2e8;
+    --ink:#2a1f27;
+    --ink-soft:#4a3d45;
+    --muted:#655360;
+    --line:#e9ddc9;
+    --z-header:50;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{
+    font-family:'Hanken Grotesk',system-ui,sans-serif;
+    color:var(--ink);background:var(--paper);
+    line-height:1.6;font-size:17.5px;overflow-x:hidden;
+  }
+  .wrap{max-width:900px;margin:0 auto;padding:0 clamp(20px,5vw,40px);}
+  h1,h2{font-family:'Marcellus','Georgia',serif;font-weight:400;letter-spacing:.2px;}
+  a{color:inherit;}
+  ::selection{background:var(--gold-light);color:var(--plum-deep);}
+  a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px;}
+
+  /* ---- header (same as home) ---- */
+  .site-header{
+    position:sticky;top:0;z-index:var(--z-header);
+    background:rgba(247,242,232,.86);
+    -webkit-backdrop-filter:saturate(1.4) blur(10px);
+            backdrop-filter:saturate(1.4) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .site-header .wrap{max-width:1080px;display:flex;align-items:center;justify-content:space-between;height:64px;}
+  .brand-mark{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--plum);}
+  .brand-mark .clef{width:26px;height:26px;flex:none;}
+  .brand-mark .name{font-family:'Marcellus',serif;font-size:19px;letter-spacing:.4px;}
+  .brand-mark .name em{font-family:'Petit Formal Script',cursive;font-style:normal;color:var(--gold-deep);font-size:20px;padding:0 1px;}
+  .header-cta{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+    font-size:15px;font-weight:600;color:var(--plum);
+    padding:9px 17px;border-radius:999px;border:1.5px solid var(--gold);
+    transition:background .18s ease,color .18s ease;
+  }
+  .header-cta svg{width:15px;height:15px;stroke:var(--gold-deep);fill:none;}
+  .header-cta:hover{background:var(--plum);color:#fbf3e6;}
+  .header-cta:hover svg{stroke:var(--gold-light);}
+
+  /* ---- page head ---- */
+  .page-head{position:relative;overflow:hidden;padding:clamp(44px,8vw,80px) 0 clamp(28px,4vw,40px);text-align:center;}
+  .page-head::before{ /* faint staff lines, as on the home hero */
+    content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(to bottom,transparent 0 15px,rgba(74,37,69,.045) 15px 16px);
+    -webkit-mask-image:radial-gradient(70% 80% at 50% 40%,#000,transparent 80%);
+            mask-image:radial-gradient(70% 80% at 50% 40%,#000,transparent 80%);
+    pointer-events:none;
+  }
+  .page-head .wrap{position:relative;display:flex;flex-direction:column;align-items:center;}
+  .flourish{display:inline-flex;align-items:center;gap:12px;margin-bottom:18px;color:var(--gold);}
+  .flourish::before,.flourish::after{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));}
+  .flourish::after{background:linear-gradient(90deg,var(--gold),transparent);}
+  .flourish svg{width:20px;height:20px;}
+  .page-head h1{font-size:clamp(38px,7vw,60px);line-height:1.02;color:var(--plum);text-wrap:balance;}
+
+  /* contents: one link per document; grows as documents are added */
+  .contents{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;margin-top:26px;}
+  .contents a{
+    display:inline-block;text-decoration:none;
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;
+    padding:10px 18px;font-size:15.5px;font-weight:500;color:var(--plum);
+    transition:border-color .18s ease,background .18s ease;
+  }
+  .contents a:hover{border-color:var(--gold);background:#fff;}
+
+  /* ---- documents ---- */
+  .docs{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:clamp(8px,2vw,16px) 0 clamp(48px,8vw,80px);}
+  .doc{display:grid;grid-template-columns:220px 1fr;gap:12px clamp(24px,5vw,56px);
+    padding:clamp(28px,4vw,40px) 0;scroll-margin-top:72px;}
+  .doc + .doc{border-top:1px solid var(--line);}
+  .doc h2{font-size:24px;line-height:1.2;color:var(--plum);text-wrap:balance;}
+  .doc p{color:var(--ink-soft);max-width:60ch;text-wrap:pretty;}
+  .doc p + p{margin-top:14px;}
+
+  .back{text-align:center;padding:clamp(36px,6vw,56px) 0;}
+  .back a{color:var(--plum);font-weight:600;text-decoration:none;
+    border-bottom:1px solid var(--gold);padding-bottom:2px;}
+  .back a:hover{border-bottom-width:2px;}
+
+  /* ---- footer (same as home) ---- */
+  footer{background:var(--plum-ink);color:#a9929f;text-align:center;padding:34px 20px;font-size:14px;line-height:1.7;}
+  footer .fname{color:var(--gold-light);font-family:'Marcellus',serif;letter-spacing:.4px;}
+  footer .powered{margin-top:10px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;}
+  footer .powered a{color:#a2909a;text-decoration:none;border-bottom:1px solid rgba(224,189,125,.24);transition:color .18s ease;}
+  footer .powered a:hover{color:var(--gold-light);}
+
+  @media (max-width:640px){
+    .header-cta span{display:none;}
+    .header-cta{padding:9px;}
+    .doc{grid-template-columns:1fr;}
+    .contents{flex-direction:column;align-items:stretch;max-width:320px;width:100%;}
+    .contents a{text-align:center;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand-mark" href="/" aria-label="Lessons with Leah — home">
+      <svg class="clef" viewBox="0 0 24 40" fill="none" stroke="var(--gold-deep)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 33.5c0 2.6-1.7 4.3-3.7 4.3-1.7 0-3-1.1-3-2.7 0-1.4 1-2.4 2.3-2.4 1.2 0 2.1.9 2.1 2 0 .9-.6 1.6-1.4 1.7M12 33.5 10.4 6.6C10.2 3.8 11.6 2 13.4 2c1.6 0 2.8 1.4 2.8 3.3 0 3.4-3.1 6.2-7 9.1C5.7 17 3 19.6 3 23.1c0 4 3.3 6.9 7.6 6.9 4 0 6.9-2.7 6.9-6.1 0-2.8-2-4.9-4.6-4.9-2.2 0-3.9 1.6-3.9 3.6"/>
+      </svg>
+      <span class="name">Lessons <em>with</em> Leah</span>
+    </a>
+    <a class="header-cta" href="mailto:leah@lessonswithleah.com?subject=Piano%20Lessons%20Inquiry">
+      <svg viewBox="0 0 24 24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg>
+      <span>Email Leah</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <span class="flourish"><svg viewBox="0 0 24 24" fill="var(--gold)" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+      <h1>Studio Policies</h1>
+      <nav aria-label="Policies on this page">
+        <ul class="contents">
+          <li><a href="#cancellations">Cancellation Policy</a></li>
+          <li><a href="#if-i-cancel">If I need to cancel</a></li>
+          <li><a href="#studio-breaks">Studio Breaks</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="docs">
+    <div class="wrap">
+
+      <section class="doc" id="cancellations" aria-labelledby="cancellations-title">
+        <h2 id="cancellations-title">Cancellation Policy</h2>
+        <div>
+          <p>I understand that life gets busy, and sometimes things come up! If your student needs to miss a piano lesson, I offer the opportunity to schedule a make-up lesson within four weeks of the original lesson date.</p>
+          <p>Please note that payment is still required for the week of the canceled lesson. Because each student's lesson time is reserved exclusively for them, tuition remains due regardless of attendance.</p>
+          <p>Make-up lessons must be arranged within four weeks of the missed lesson and are subject to my availability.</p>
+          <p>Thank you for your understanding and for being a part of my piano studio!</p>
+        </div>
+      </section>
+
+      <section class="doc" id="if-i-cancel" aria-labelledby="if-i-cancel-title">
+        <h2 id="if-i-cancel-title">If I need to cancel</h2>
+        <div>
+          <p>Occasionally, I may need to cancel lessons due to travel, personal commitments, or unforeseen circumstances. In these situations, I will provide as much advance notice as possible.</p>
+          <p>Because I may not always be available to schedule a make-up lesson, any lesson canceled by me will be refunded or credited toward the following month's tuition.</p>
+          <p>Thank you for your understanding and flexibility! I truly appreciate the families who make my piano studio a part of their weekly routine.</p>
+        </div>
+      </section>
+
+      <section class="doc" id="studio-breaks" aria-labelledby="studio-breaks-title">
+        <h2 id="studio-breaks-title">Studio Breaks</h2>
+        <div>
+          <p>My piano studio will observe scheduled seasonal breaks throughout the year, including holidays and designated vacation weeks. These breaks will be communicated in advance so families can plan accordingly.</p>
+          <p>Tuition is structured to account for these scheduled breaks throughout the year. There will be no additional charges for lessons that fall during designated studio breaks.</p>
+          <p>Thank you for allowing time for rest, holidays, and family time while continuing to make music a part of your routine!</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <p class="back"><a href="/">Back to Lessons with Leah</a></p>
+</main>
+
+<footer>
+  <div>© <span id="yr"></span> <span class="fname">Lessons with Leah</span> · Piano Lessons · Pickerington, OH</div>
+  <div class="powered"><a href="https://bishop.therolstons.com/" target="_blank" rel="noopener">Powered by The Bishop</a></div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>
